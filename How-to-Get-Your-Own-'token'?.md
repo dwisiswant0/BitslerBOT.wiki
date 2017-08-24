@@ -4,3 +4,4 @@
 ```javascript
 console.log(access_token)
 ```
+![](https://user-images.githubusercontent.com/25837540/29649000-ab17520e-88bb-11e7-8b3e-4add36896c9f.gif)
